@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cúspide Clínica Dental · Odontología integral en San Salvador</title>
+  <meta name="description" content="Clínica dental en San Salvador: limpieza, ortodoncia, implantes, blanqueamiento y odontopediatría. Primera valoración sin costo. Agenda por WhatsApp.">
+  <meta name="theme-color" content="#2536C4">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232536C4'/%3E%3Cpath d='M11 8c-3 0-4.4 2.8-4 6 .3 2.4 1.4 4.3 1.8 6.6.4 2.5.9 5.4 2.6 5.4 1.6 0 1.9-3 2.4-5 .3-1.6 1-2.4 2.2-2.4s1.9.8 2.2 2.4c.5 2 .8 5 2.4 5 1.8 0 2.2-2.9 2.6-5.4.4-2.3 1.5-4.2 1.8-6.6.4-3.2-1-6-4-6-2.1 0-3.1 1-5 1s-2.9-1-5-1z' fill='white'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- SECCIÓN: sprite de íconos SVG (se reutilizan con <use href="#i-...">) -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-tooth" viewBox="0 0 24 24"><path d="M7.5 3C4.8 3 3.6 5.4 4 8.2c.3 2.1 1.2 3.7 1.6 5.7.4 2.2.8 6.1 2.4 6.1 1.5 0 1.7-2.6 2.1-4.4.3-1.4.9-2.1 1.9-2.1s1.6.7 1.9 2.1c.4 1.8.6 4.4 2.1 4.4 1.6 0 2-3.9 2.4-6.1.4-2 1.3-3.6 1.6-5.7C20.4 5.4 19.2 3 16.5 3c-1.9 0-2.8.9-4.5.9S9.4 3 7.5 3z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18M7 15h4"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 015.5 4H8M16 4h2.5A1.5 1.5 0 0120 5.5V8M20 16v2.5a1.5 1.5 0 01-1.5 1.5H16M8 20H5.5A1.5 1.5 0 014 18.5V16M7 12h10"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7z"/><path d="M19 16c.2 1.6.9 2.3 2.5 2.5-1.6.2-2.3.9-2.5 2.5-.2-1.6-.9-2.3-2.5-2.5 1.6-.2 2.3-.9 2.5-2.5z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.5 4h3l1.8 4.6-2.1 1.4a11 11 0 005.8 5.8l1.4-2.1L20 15.5v3a2 2 0 01-2.2 2A16.5 16.5 0 013.5 6.2 2 2 0 015.5 4z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8c-1.5-3-5-3.5-5-1.5S10 8 12 8zm0 0c1.5-3 5-3.5 5-1.5S14 8 12 8z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4 17.5V13c0-3.6 1.8-6.3 5.3-7.5l.7 1.6C8.1 8 7.2 9.5 7.1 11.5H10v6H4zm9.5 0V13c0-3.6 1.8-6.3 5.3-7.5l.7 1.6c-1.9.9-2.8 2.4-2.9 4.4h2.9v6h-6z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 3.2a8.8 8.8 0 00-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1012 3.2z"/><path fill="currentColor" stroke="none" d="M9 8.2c.2-.4.5-.4.8-.4h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.4.7 1.6 2 2.9 2.5.3.1.4.1.6-.1l.6-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4 0 .3 0 1-.5 1.5-.5.5-1.4.8-2.1.7-1-.1-2.8-.8-4.3-2.3S8.6 11.2 8.5 10.2c-.1-.8.2-1.6.5-2z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14a4 4 0 00-4 4v2H7.5v3.5H10V21h3.5v-6.5H16l.5-3.5h-3V9c0-.3.2-.5.5-.5z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 11-3.5-3.5M14 3c.3 2.6 2.2 4.6 5 4.8"/></symbol>
+    <!-- Ilustraciones de sonrisa (respaldo de la galería de casos cuando no hay fotos) -->
+    <clipPath id="mouth-clip"><path d="M20 118 Q200 -6 380 118 Q200 236 20 118Z"/></clipPath>
+    <symbol id="smile-aligned" viewBox="0 0 400 240">
+      <path fill="#C4596A" stroke="none" d="M2 118 Q200 -44 398 118 Q200 274 2 118Z"/>
+      <path fill="#3E1218" stroke="none" d="M20 118 Q200 -6 380 118 Q200 236 20 118Z"/>
+      <g clip-path="url(#mouth-clip)">
+        <path fill="#D9707A" stroke="none" d="M20 120 Q200 14 380 120 L380 128 Q200 46 20 128Z"/>
+        <g opacity=".85"><rect x="99" y="146" width="32" height="32" rx="9"/><rect x="133" y="148" width="32" height="32" rx="9"/><rect x="167" y="149" width="32" height="32" rx="9"/><rect x="201" y="149" width="32" height="32" rx="9"/><rect x="235" y="148" width="32" height="32" rx="9"/><rect x="269" y="146" width="32" height="32" rx="9"/></g>
+        <rect x="59" y="100" width="28" height="44" rx="11"/><rect x="89" y="88" width="32" height="54" rx="11"/><rect x="123" y="80" width="34" height="62" rx="11"/><rect x="159" y="74" width="40" height="70" rx="12"/><rect x="201" y="74" width="40" height="70" rx="12"/><rect x="243" y="80" width="34" height="62" rx="11"/><rect x="279" y="88" width="32" height="54" rx="11"/><rect x="313" y="100" width="28" height="44" rx="11"/>
+      </g>
+    </symbol>
+    <symbol id="smile-crooked" viewBox="0 0 400 240">
+      <path fill="#C4596A" stroke="none" d="M2 118 Q200 -44 398 118 Q200 274 2 118Z"/>
+      <path fill="#3E1218" stroke="none" d="M20 118 Q200 -6 380 118 Q200 236 20 118Z"/>
+      <g clip-path="url(#mouth-clip)">
+        <path fill="#D9707A" stroke="none" d="M20 120 Q200 14 380 120 L380 128 Q200 46 20 128Z"/>
+        <g opacity=".85"><rect x="99" y="148" width="32" height="32" rx="9" transform="rotate(8 115 164)"/><rect x="131" y="146" width="32" height="32" rx="9"/><rect x="169" y="152" width="32" height="32" rx="9" transform="rotate(-10 185 168)"/><rect x="199" y="147" width="32" height="32" rx="9" transform="rotate(12 215 163)"/><rect x="237" y="150" width="32" height="32" rx="9"/><rect x="269" y="146" width="32" height="32" rx="9" transform="rotate(-6 285 162)"/></g>
+        <rect x="59" y="100" width="28" height="44" rx="11"/><rect x="91" y="92" width="32" height="54" rx="11" transform="rotate(7 107 119)"/><rect x="127" y="84" width="34" height="62" rx="11" transform="rotate(-11 144 115)"/><rect x="157" y="80" width="40" height="70" rx="12" transform="rotate(6 177 115)"/><rect x="199" y="76" width="40" height="70" rx="12" transform="rotate(-8 219 111)"/><rect x="241" y="84" width="34" height="62" rx="11" transform="rotate(12 258 115)"/><rect x="279" y="88" width="32" height="54" rx="11"/><rect x="313" y="100" width="28" height="44" rx="11" transform="rotate(-5 327 122)"/>
+      </g>
+    </symbol>
+    <symbol id="smile-gap" viewBox="0 0 400 240">
+      <path fill="#C4596A" stroke="none" d="M2 118 Q200 -44 398 118 Q200 274 2 118Z"/>
+      <path fill="#3E1218" stroke="none" d="M20 118 Q200 -6 380 118 Q200 236 20 118Z"/>
+      <g clip-path="url(#mouth-clip)">
+        <path fill="#D9707A" stroke="none" d="M20 120 Q200 14 380 120 L380 128 Q200 46 20 128Z"/>
+        <g opacity=".85"><rect x="99" y="146" width="32" height="32" rx="9"/><rect x="133" y="148" width="32" height="32" rx="9"/><rect x="167" y="149" width="32" height="32" rx="9"/><rect x="201" y="149" width="32" height="32" rx="9"/><rect x="235" y="148" width="32" height="32" rx="9"/><rect x="269" y="146" width="32" height="32" rx="9"/></g>
+        <rect x="59" y="100" width="28" height="44" rx="11"/><rect x="89" y="88" width="32" height="54" rx="11"/><rect x="159" y="74" width="40" height="70" rx="12"/><rect x="201" y="74" width="40" height="70" rx="12"/><rect x="243" y="80" width="34" height="62" rx="11"/><rect x="279" y="88" width="32" height="54" rx="11"/><rect x="313" y="100" width="28" height="44" rx="11"/>
+      </g>
+    </symbol>
+    <symbol id="smile-chipped" viewBox="0 0 400 240">
+      <path fill="#C4596A" stroke="none" d="M2 118 Q200 -44 398 118 Q200 274 2 118Z"/>
+      <path fill="#3E1218" stroke="none" d="M20 118 Q200 -6 380 118 Q200 236 20 118Z"/>
+      <g clip-path="url(#mouth-clip)">
+        <path fill="#D9707A" stroke="none" d="M20 120 Q200 14 380 120 L380 128 Q200 46 20 128Z"/>
+        <g opacity=".85"><rect x="99" y="146" width="32" height="32" rx="9"/><rect x="133" y="148" width="32" height="32" rx="9"/><rect x="167" y="149" width="32" height="32" rx="9"/><rect x="201" y="149" width="32" height="32" rx="9"/><rect x="235" y="148" width="32" height="32" rx="9"/><rect x="269" y="146" width="32" height="32" rx="9"/></g>
+        <rect x="59" y="100" width="28" height="40" rx="11"/><rect x="89" y="88" width="32" height="44" rx="11"/><rect x="123" y="80" width="34" height="58" rx="11"/><path d="M171 74h16a12 12 0 0112 12v40l-8 6-10-4-10 8-10-6V86a12 12 0 0110-12z"/><rect x="201" y="74" width="40" height="56" rx="12"/><rect x="243" y="80" width="34" height="50" rx="11"/><rect x="279" y="88" width="32" height="54" rx="11"/><rect x="313" y="100" width="28" height="38" rx="11"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- SECCIÓN: encabezado y navegación -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Cúspide Clínica Dental, ir al inicio">
+        <span class="brand__mark" aria-hidden="true"><svg class="i"><use href="#i-tooth"/></svg></span>
+        <span class="brand__name">Cúspide<span class="brand__sub">Clínica Dental</span></span>
+      </a>
+
+      <nav class="nav" id="menu-principal" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#resultados">Resultados</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#precios">Precios</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav__cta" href="#agenda">Agendar cita</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+        <svg class="i i--open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="i i--close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- SECCIÓN: hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow" data-reveal>Odontología integral · San Salvador</p>
+          <h1 class="hero__title" id="hero-title" data-reveal>
+            Tu sonrisa, <em class="serif">en manos</em> que no tienen prisa.
+          </h1>
+          <p class="hero__lead" data-reveal>
+            Diagnóstico digital, tratamientos sin sorpresas y un plan escrito antes de empezar.
+            Primera valoración sin costo para nuevos pacientes.
+          </p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--primary" href="https://wa.me/503XXXXXXXX?text=Hola%20C%C3%BAspide%2C%20quiero%20agendar%20mi%20valoraci%C3%B3n%20gratuita." target="_blank" rel="noopener">
+              <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Agendar por WhatsApp
+            </a>
+            <a class="btn btn--ghost" href="#servicios">
+              Ver tratamientos
+              <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+
+          <dl class="hero__stats" data-reveal>
+            <div class="stat">
+              <dt>Años cuidando sonrisas</dt>
+              <dd><span data-count="15">15</span>+</dd>
+            </div>
+            <div class="stat">
+              <dt>Pacientes atendidos</dt>
+              <dd><span data-count="8200" data-format="miles">8,200</span></dd>
+            </div>
+            <div class="stat">
+              <dt>Calificación en Google</dt>
+              <dd>4.9<svg class="i i--star" aria-hidden="true"><use href="#i-star"/></svg></dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Visual del hero: ilustración CSS + SVG. Reemplazable por una foto en assets/img/ -->
+        <div class="hero__visual" data-reveal>
+          <img class="media" src="assets/img/hero.jpg" alt="Odontólogo conversando con una paciente en el consultorio" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+          <div class="arch" aria-hidden="true">
+            <span class="arch__ring arch__ring--1"></span>
+            <span class="arch__ring arch__ring--2"></span>
+            <span class="arch__ring arch__ring--3"></span>
+            <svg class="arch__tooth" viewBox="0 0 24 24"><use href="#i-tooth"/></svg>
+          </div>
+
+          <div class="float-card float-card--rating">
+            <span class="float-card__stars" aria-hidden="true">
+              <svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg>
+            </span>
+            <p><strong>4.9 de 5</strong> · 620 reseñas</p>
+          </div>
+
+          <div class="float-card float-card--slot">
+            <span class="float-card__icon" aria-hidden="true"><svg class="i"><use href="#i-calendar"/></svg></span>
+            <p><strong>Citas esta semana</strong><span>Lun a sáb · respuesta en 15 min</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: franja de confianza -->
+    <section class="trust" aria-label="Por qué los pacientes confían en nosotros">
+      <div class="container">
+        <ul class="trust__list">
+          <li><svg class="i" aria-hidden="true"><use href="#i-scan"/></svg>Rayos X y escáner 3D digital</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>Esterilización certificada</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-card"/></svg>Hasta 12 cuotas sin intereses</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>Abierto sábados</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: servicios -->
+    <section class="section services" id="servicios" aria-labelledby="servicios-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>Tratamientos</p>
+            <h2 class="section-title" id="servicios-title" data-reveal>Todo lo que tu boca necesita, <em class="serif">bajo un mismo techo</em></h2>
+          </div>
+          <p class="section-lead" data-reveal>Precios de referencia. El costo final se confirma por escrito en tu valoración, antes de iniciar cualquier tratamiento.</p>
+        </header>
+
+        <ol class="service-list">
+          <li class="service" data-reveal>
+            <span class="service__num" aria-hidden="true">01</span>
+            <h3 class="service__name">Limpieza y prevención</h3>
+            <p class="service__desc">Limpieza ultrasónica, pulido y flúor. La base para que nada más sea necesario.</p>
+            <p class="service__price"><span>desde</span> $35</p>
+            <a class="service__book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola, quiero agendar una cita para: Limpieza y prevención. ¿Qué horarios tienen disponibles?" target="_blank" rel="noopener" aria-label="Reservar Limpieza y prevención por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a>
+          </li>
+          <li class="service" data-reveal>
+            <span class="service__num" aria-hidden="true">02</span>
+            <h3 class="service__name">Ortodoncia y alineadores</h3>
+            <p class="service__desc">Brackets metálicos, estéticos o alineadores transparentes con simulación 3D.</p>
+            <p class="service__price"><span>desde</span> $65/mes</p>
+            <a class="service__book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola, quiero agendar una cita para: Ortodoncia y alineadores. ¿Qué horarios tienen disponibles?" target="_blank" rel="noopener" aria-label="Reservar Ortodoncia y alineadores por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a>
+          </li>
+          <li class="service" data-reveal>
+            <span class="service__num" aria-hidden="true">03</span>
+            <h3 class="service__name">Implantes dentales</h3>
+            <p class="service__desc">Reemplazo fijo de piezas perdidas con cirugía guiada y planificación digital.</p>
+            <p class="service__price"><span>desde</span> $850</p>
+            <a class="service__book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola, quiero agendar una cita para: Implantes dentales. ¿Qué horarios tienen disponibles?" target="_blank" rel="noopener" aria-label="Reservar Implantes dentales por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a>
+          </li>
+          <li class="service" data-reveal>
+            <span class="service__num" aria-hidden="true">04</span>
+            <h3 class="service__name">Blanqueamiento</h3>
+            <p class="service__desc">En consultorio o con guardas a medida. Resultados visibles desde la primera sesión.</p>
+            <p class="service__price"><span>desde</span> $180</p>
+            <a class="service__book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola, quiero agendar una cita para: Blanqueamiento. ¿Qué horarios tienen disponibles?" target="_blank" rel="noopener" aria-label="Reservar Blanqueamiento por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a>
+          </li>
+          <li class="service" data-reveal>
+            <span class="service__num" aria-hidden="true">05</span>
+            <h3 class="service__name">Diseño de sonrisa</h3>
+            <p class="service__desc">Carillas y resinas estéticas diseñadas contigo, viendo el resultado antes de hacerlo.</p>
+            <p class="service__price"><span>desde</span> $280</p>
+            <a class="service__book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola, quiero agendar una cita para: Diseño de sonrisa. ¿Qué horarios tienen disponibles?" target="_blank" rel="noopener" aria-label="Reservar Diseño de sonrisa por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a>
+          </li>
+          <li class="service" data-reveal>
+            <span class="service__num" aria-hidden="true">06</span>
+            <h3 class="service__name">Odontopediatría</h3>
+            <p class="service__desc">Consultas tranquilas para niños desde el primer diente, con sala adaptada.</p>
+            <p class="service__price"><span>desde</span> $30</p>
+            <a class="service__book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola, quiero agendar una cita para: Odontopediatría. ¿Qué horarios tienen disponibles?" target="_blank" rel="noopener" aria-label="Reservar Odontopediatría por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: propuesta de valor / por qué elegirnos -->
+    <section class="section section--tinted why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-reveal>Por qué Cúspide</p>
+          <h2 class="section-title" id="why-title" data-reveal>Sin prisas, sin sorpresas, <em class="serif">sin miedo</em></h2>
+        </header>
+
+        <div class="bento">
+          <article class="bento__card bento__card--hero" data-reveal>
+            <p class="bento__kicker">Nuestra promesa</p>
+            <h3>Plan de tratamiento por escrito, con precio cerrado, antes de tocar un solo diente.</h3>
+            <p>Si el plan cambia, te lo explicamos y lo firmas otra vez. Nunca pagarás algo que no aprobaste.</p>
+            <dl class="bento__stats">
+              <div><dt>Pacientes que regresan</dt><dd>96%</dd></div>
+              <div><dt>Minutos de espera promedio</dt><dd>&lt;10</dd></div>
+            </dl>
+          </article>
+
+          <article class="bento__card" data-reveal>
+            <span class="icon-badge" aria-hidden="true"><svg class="i"><use href="#i-scan"/></svg></span>
+            <h3>Diagnóstico digital</h3>
+            <p>Escáner intraoral y radiografía de baja radiación. Ves en pantalla lo mismo que vemos nosotros.</p>
+          </article>
+
+          <article class="bento__card" data-reveal>
+            <span class="icon-badge" aria-hidden="true"><svg class="i"><use href="#i-sparkle"/></svg></span>
+            <h3>Atención sin dolor</h3>
+            <p>Anestesia computarizada y sedación consciente para pacientes con ansiedad dental.</p>
+          </article>
+
+          <article class="bento__card" data-reveal>
+            <span class="icon-badge" aria-hidden="true"><svg class="i"><use href="#i-card"/></svg></span>
+            <h3>Pagos a tu ritmo</h3>
+            <p>Hasta 12 cuotas sin intereses con tarjetas participantes y planes propios de membresía.</p>
+          </article>
+
+          <article class="bento__card" data-reveal>
+            <span class="icon-badge" aria-hidden="true"><svg class="i"><use href="#i-clock"/></svg></span>
+            <h3>Horario real</h3>
+            <p>Lunes a viernes hasta las 6:00 p. m. y sábados por la mañana. Urgencias el mismo día.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: proceso / primera visita -->
+    <section class="section process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow" data-reveal>Tu primera visita</p>
+          <h2 class="section-title" id="process-title" data-reveal>De la consulta a tu nueva sonrisa, <em class="serif">en cuatro pasos</em></h2>
+        </header>
+
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__num">1</span>
+            <h3>Escríbenos</h3>
+            <p>Por WhatsApp o el formulario. Te confirmamos fecha y hora en minutos.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">2</span>
+            <h3>Valoración gratuita</h3>
+            <p>Revisión completa, fotografías y escaneo digital. Unos 40 minutos.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">3</span>
+            <h3>Plan por escrito</h3>
+            <p>Opciones, tiempos y precio cerrado. Tú decides sin presión.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num">4</span>
+            <h3>Tratamiento y seguimiento</h3>
+            <p>Te acompañamos en cada cita y te recordamos tus controles.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: casos antes / después (galería con filtros) -->
+    <section class="section section--tinted cases" id="resultados" aria-labelledby="results-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>Casos de nuestro equipo</p>
+            <h2 class="section-title" id="results-title" data-reveal>Resultados que <em class="serif">se notan</em></h2>
+          </div>
+          <p class="section-lead" data-reveal>Desliza sobre cada caso para comparar el antes y el después. Filtra por el tratamiento que te interesa.</p>
+        </header>
+        <div class="filters" role="group" aria-label="Filtrar casos por tratamiento" data-reveal>
+          <button class="filter" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="filter" type="button" data-filter="estetica" aria-pressed="false">Estética</button>
+          <button class="filter" type="button" data-filter="ortodoncia" aria-pressed="false">Ortodoncia</button>
+          <button class="filter" type="button" data-filter="implantes" aria-pressed="false">Implantes y restauración</button>
+        </div>
+        <p class="sr-only" id="cases-status" aria-live="polite"></p>
+
+        <!-- Cada caso acepta fotos reales: guarda assets/img/casos/caso-N-antes.jpg y caso-N-despues.jpg.
+             Si no existen, se muestra la ilustración SVG automáticamente. -->
+        <ul class="cases__grid">
+          <li class="case" data-cat="estetica" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: dientes con tono amarillento">
+                  <img class="media" src="assets/img/casos/caso-1-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--stained" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: dientes blancos y luminosos">
+                  <img class="media" src="assets/img/casos/caso-1-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después del blanqueamiento">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Estética</p>
+                <h3 class="case__title">Blanqueamiento en consultorio</h3>
+                <p class="case__meta">2 sesiones · Dra. Andrea Morales</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20blanqueamiento." data-wa="Hola, vi el caso de blanqueamiento en su página y quiero un resultado así. ¿Me dan información?" target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="case" data-cat="ortodoncia" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: dientes apiñados y girados">
+                  <img class="media" src="assets/img/casos/caso-2-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--dull" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-crooked"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: dientes alineados">
+                  <img class="media" src="assets/img/casos/caso-2-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de los alineadores">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Ortodoncia</p>
+                <h3 class="case__title">Alineadores transparentes</h3>
+                <p class="case__meta">14 meses · Dra. Andrea Morales</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20alineadores." data-wa="Hola, vi el caso de alineadores transparentes en su página y quiero un resultado así. ¿Me dan información?" target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="case" data-cat="implantes" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: espacio por una pieza perdida">
+                  <img class="media" src="assets/img/casos/caso-3-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--dull" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-gap"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: pieza reemplazada con implante, sonrisa completa">
+                  <img class="media" src="assets/img/casos/caso-3-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después del implante">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Implantes</p>
+                <h3 class="case__title">Implante unitario con corona</h3>
+                <p class="case__meta">4 meses · Dr. Rodrigo Hernández</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20implantes." data-wa="Hola, vi el caso de implante dental en su página y quiero información para mi caso." target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="case" data-cat="estetica" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: bordes desgastados y dientes de distinto largo">
+                  <img class="media" src="assets/img/casos/caso-4-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--dull" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-chipped"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: carillas con bordes parejos">
+                  <img class="media" src="assets/img/casos/caso-4-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de las carillas">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Estética</p>
+                <h3 class="case__title">Carillas de resina</h3>
+                <p class="case__meta">2 citas · Dra. Andrea Morales</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20carillas." data-wa="Hola, vi el caso de carillas en su página y quiero un resultado así. ¿Me dan información?" target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="case" data-cat="ortodoncia" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: dientes desalineados con manchas leves">
+                  <img class="media" src="assets/img/casos/caso-5-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--stained" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-crooked"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: dientes alineados y más claros">
+                  <img class="media" src="assets/img/casos/caso-5-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de los brackets">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Ortodoncia</p>
+                <h3 class="case__title">Brackets estéticos + blanqueamiento</h3>
+                <p class="case__meta">18 meses · Dra. Andrea Morales</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20brackets." data-wa="Hola, vi el caso de brackets estéticos en su página y quiero información para mi caso." target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="case" data-cat="implantes" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: pieza perdida y tono opaco">
+                  <img class="media" src="assets/img/casos/caso-6-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--stained" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-gap"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: puente fijo, sonrisa completa y uniforme">
+                  <img class="media" src="assets/img/casos/caso-6-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después del puente fijo">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Restauración</p>
+                <h3 class="case__title">Puente fijo de porcelana</h3>
+                <p class="case__meta">3 semanas · Dr. Rodrigo Hernández</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20puentes%20y%20coronas." data-wa="Hola, vi el caso de puente fijo en su página y quiero información para mi caso." target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+        <p class="cases__note" data-reveal>Ilustraciones de referencia. Sustitúyelas por fotografías reales de pacientes, siempre con su consentimiento firmado.</p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: equipo (tarjetas interactivas) -->
+    <section class="section team" id="equipo" aria-labelledby="team-title">
+      <div class="container">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow" data-reveal>Equipo</p>
+            <h2 class="section-title" id="team-title" data-reveal>Especialistas que <em class="serif">te explican</em> antes de actuar</h2>
+          </div>
+          <p class="section-lead" data-reveal>Toca el botón de cada especialista para ver su perfil y agendar directamente con él o ella.</p>
+        </header>
+
+        <!-- Fotos: guarda assets/img/equipo/<nombre>.jpg. Si no existen, se muestra el retrato de respaldo. -->
+        <ul class="team__grid">
+          <li class="member" data-reveal>
+            <article class="member__card">
+              <div class="member__visual">
+                <div class="member__media" role="img" aria-label="Retrato de la Dra. Andrea Morales, ortodoncista">
+                  <img class="media" src="assets/img/equipo/andrea-morales.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <span class="member__initials" aria-hidden="true">AM</span>
+                </div>
+                <div class="member__more" id="perfil-am">
+                  <ul class="member__facts">
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>12 años de experiencia</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Certificada en alineadores transparentes</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Más de 900 casos de ortodoncia</li>
+                  </ul>
+                  <a class="btn btn--light btn--sm" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quisiera%20agendar%20con%20la%20Dra.%20Andrea%20Morales." data-wa="Hola, quisiera agendar una cita con la Dra. Andrea Morales (ortodoncia)." target="_blank" rel="noopener">
+                    <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Agendar con ella
+                  </a>
+                </div>
+              </div>
+              <div class="member__body">
+                <p class="member__role">Ortodoncia</p>
+                <h3 class="member__name">Dra. Andrea Morales</h3>
+                <button class="member__toggle" type="button" aria-expanded="false" aria-controls="perfil-am" aria-label="Ver perfil de la Dra. Andrea Morales"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></button>
+              </div>
+            </article>
+          </li>
+          <li class="member" data-reveal>
+            <article class="member__card">
+              <div class="member__visual">
+                <div class="member__media" role="img" aria-label="Retrato del Dr. Rodrigo Hernández, implantólogo">
+                  <img class="media" src="assets/img/equipo/rodrigo-hernandez.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <span class="member__initials" aria-hidden="true">RH</span>
+                </div>
+                <div class="member__more" id="perfil-rh">
+                  <ul class="member__facts">
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>15 años de experiencia</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Especialista en cirugía guiada</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Más de 1,100 implantes colocados</li>
+                  </ul>
+                  <a class="btn btn--light btn--sm" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quisiera%20agendar%20con%20el%20Dr.%20Rodrigo%20Hern%C3%A1ndez." data-wa="Hola, quisiera agendar una cita con el Dr. Rodrigo Hernández (implantes)." target="_blank" rel="noopener">
+                    <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Agendar con él
+                  </a>
+                </div>
+              </div>
+              <div class="member__body">
+                <p class="member__role">Implantología</p>
+                <h3 class="member__name">Dr. Rodrigo Hernández</h3>
+                <button class="member__toggle" type="button" aria-expanded="false" aria-controls="perfil-rh" aria-label="Ver perfil del Dr. Rodrigo Hernández"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></button>
+              </div>
+            </article>
+          </li>
+          <li class="member" data-reveal>
+            <article class="member__card">
+              <div class="member__visual">
+                <div class="member__media" role="img" aria-label="Retrato de la Dra. Sofía Castillo, odontopediatra">
+                  <img class="media" src="assets/img/equipo/sofia-castillo.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <span class="member__initials" aria-hidden="true">SC</span>
+                </div>
+                <div class="member__more" id="perfil-sc">
+                  <ul class="member__facts">
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>9 años de experiencia</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Manejo de ansiedad infantil</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Atiende desde el primer diente</li>
+                  </ul>
+                  <a class="btn btn--light btn--sm" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quisiera%20agendar%20con%20la%20Dra.%20Sof%C3%ADa%20Castillo." data-wa="Hola, quisiera agendar una cita para mi hijo/a con la Dra. Sofía Castillo (odontopediatría)." target="_blank" rel="noopener">
+                    <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Agendar con ella
+                  </a>
+                </div>
+              </div>
+              <div class="member__body">
+                <p class="member__role">Odontopediatría</p>
+                <h3 class="member__name">Dra. Sofía Castillo</h3>
+                <button class="member__toggle" type="button" aria-expanded="false" aria-controls="perfil-sc" aria-label="Ver perfil de la Dra. Sofía Castillo"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></button>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: testimonios -->
+    <section class="section section--tinted testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow" data-reveal>Testimonios</p>
+          <h2 class="section-title" id="testimonials-title" data-reveal>Lo que dicen <em class="serif">nuestros pacientes</em></h2>
+        </header>
+
+        <div class="quotes" tabindex="0" role="region" aria-label="Testimonios, desplazable horizontalmente en móvil">
+          <figure class="quote" data-reveal>
+            <svg class="i quote__mark" aria-hidden="true"><use href="#i-quote"/></svg>
+            <blockquote><p>Llevaba años sin ir al dentista por miedo. Me explicaron todo con calma y no sentí nada. Ahora llevo a mis hijos.</p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">KM</span><span><strong>Karla M.</strong>Limpieza y resinas</span></figcaption>
+          </figure>
+          <figure class="quote" data-reveal>
+            <svg class="i quote__mark" aria-hidden="true"><use href="#i-quote"/></svg>
+            <blockquote><p>El precio del implante fue exactamente el que me dieron por escrito. Ni un dólar más. Eso no me había pasado nunca.</p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">ER</span><span><strong>Ernesto R.</strong>Implante dental</span></figcaption>
+          </figure>
+          <figure class="quote" data-reveal>
+            <svg class="i quote__mark" aria-hidden="true"><use href="#i-quote"/></svg>
+            <blockquote><p>Con los alineadores pude ver en 3D cómo iba a quedar antes de empezar. Diez meses después, igualito.</p></blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">GP</span><span><strong>Gabriela P.</strong>Alineadores transparentes</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: precios -->
+    <section class="section pricing" id="precios" aria-labelledby="pricing-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow" data-reveal>Precios</p>
+          <h2 class="section-title" id="pricing-title" data-reveal>Empieza por lo esencial, <em class="serif">sin compromiso</em></h2>
+        </header>
+
+        <div class="plans">
+          <article class="plan" data-reveal>
+            <h3 class="plan__name">Valoración inicial</h3>
+            <p class="plan__price"><span class="plan__amount">$0</span><span class="plan__period">nuevos pacientes</span></p>
+            <ul class="plan__list">
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Revisión clínica completa</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Fotografías intraorales</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Plan de tratamiento por escrito</li>
+            </ul>
+            <a class="btn btn--outline btn--block" href="#agenda">Reservar valoración</a>
+          </article>
+
+          <article class="plan plan--featured" data-reveal>
+            <p class="plan__badge">Más elegido</p>
+            <h3 class="plan__name">Plan Sonrisa</h3>
+            <p class="plan__price"><span class="plan__amount">$19</span><span class="plan__period">al mes · membresía anual</span></p>
+            <ul class="plan__list">
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>2 limpiezas completas al año</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Radiografía panorámica anual</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>15% de descuento en tratamientos</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Urgencias con prioridad</li>
+            </ul>
+            <a class="btn btn--light btn--block" href="#agenda">Quiero el Plan Sonrisa</a>
+          </article>
+
+          <article class="plan" data-reveal>
+            <h3 class="plan__name">Limpieza completa</h3>
+            <p class="plan__price"><span class="plan__amount">$45</span><span class="plan__period">por sesión</span></p>
+            <ul class="plan__list">
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Limpieza ultrasónica</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Pulido y aplicación de flúor</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Revisión con el especialista</li>
+            </ul>
+            <a class="btn btn--outline btn--block" href="#agenda">Agendar limpieza</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: garantía y bono -->
+    <section class="section section--tight assurance" aria-label="Garantía y bono de bienvenida">
+      <div class="container assurance__grid">
+        <article class="assurance__card" data-reveal>
+          <span class="icon-badge icon-badge--light" aria-hidden="true"><svg class="i"><use href="#i-shield"/></svg></span>
+          <div>
+            <h2 class="assurance__title">Garantía Cúspide de 12 meses</h2>
+            <p>Si una restauración, resina o corona presenta una falla de fabricación en el primer año, la reparamos sin costo.</p>
+          </div>
+        </article>
+        <article class="assurance__card assurance__card--bonus" data-reveal>
+          <span class="icon-badge" aria-hidden="true"><svg class="i"><use href="#i-gift"/></svg></span>
+          <div>
+            <h2 class="assurance__title">Bono de bienvenida</h2>
+            <p>Kit de higiene profesional y 10% de descuento en tu primer tratamiento al agendar desde esta página.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: preguntas frecuentes -->
+    <section class="section section--tinted faq" id="preguntas" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <header class="section-head faq__head">
+          <p class="eyebrow" data-reveal>Preguntas frecuentes</p>
+          <h2 class="section-title" id="faq-title" data-reveal>Lo que nos preguntan <em class="serif">antes de venir</em></h2>
+          <p class="section-lead" data-reveal>¿No encuentras tu duda? Escríbenos por WhatsApp y te responde una persona del equipo.</p>
+        </header>
+
+        <div class="faq__list">
+          <details class="faq__item" data-reveal>
+            <summary>¿La primera valoración realmente no tiene costo?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>Sí. Para nuevos pacientes, la revisión clínica, las fotografías y el plan por escrito son gratuitos. Las radiografías se cobran solo si las necesitas y las autorizas.</p>
+          </details>
+          <details class="faq__item" data-reveal>
+            <summary>Me da miedo el dentista, ¿qué hacen para que no duela?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>Usamos anestesia computarizada, que se aplica de forma lenta y casi imperceptible. Para casos de ansiedad alta ofrecemos sedación consciente.</p>
+          </details>
+          <details class="faq__item" data-reveal>
+            <summary>¿Aceptan seguros médicos?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>Trabajamos con las principales aseguradoras del país por reembolso. Te entregamos la factura y el informe clínico para tu trámite.</p>
+          </details>
+          <details class="faq__item" data-reveal>
+            <summary>¿Puedo pagar en cuotas?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>Sí, hasta 12 cuotas sin intereses con tarjetas participantes. En ortodoncia también manejamos pagos mensuales directos con la clínica.</p>
+          </details>
+          <details class="faq__item" data-reveal>
+            <summary>¿Atienden urgencias?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>Sí. Si tienes dolor, una pieza rota o inflamación, escríbenos por WhatsApp y te damos espacio el mismo día dentro del horario de atención.</p>
+          </details>
+          <details class="faq__item" data-reveal>
+            <summary>¿Desde qué edad pueden venir los niños?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>Recomendamos la primera visita cuando sale el primer diente, o a más tardar al cumplir un año.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: agenda / contacto -->
+    <section class="section contact" id="agenda" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__form-wrap" data-reveal>
+          <p class="eyebrow">Agenda</p>
+          <h2 class="section-title" id="contact-title">Reserva tu <em class="serif">valoración gratuita</em></h2>
+          <p class="section-lead">Completa los datos y se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+
+          <form class="form" id="form-cita" novalidate>
+            <div class="field">
+              <label for="f-nombre">Nombre completo</label>
+              <input id="f-nombre" name="nombre" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-tel">Teléfono</label>
+              <input id="f-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="7000-0000" required>
+            </div>
+            <div class="field">
+              <label for="f-servicio">Tratamiento de interés</label>
+              <select id="f-servicio" name="servicio">
+                <option>Valoración general</option>
+                <option>Limpieza y prevención</option>
+                <option>Ortodoncia y alineadores</option>
+                <option>Implantes dentales</option>
+                <option>Blanqueamiento</option>
+                <option>Diseño de sonrisa</option>
+                <option>Odontopediatría</option>
+                <option>Urgencia</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-fecha">Fecha preferida <span class="field__opt">(opcional)</span></label>
+              <input id="f-fecha" name="fecha" type="date">
+            </div>
+            <div class="field field--full">
+              <label for="f-msg">Comentario <span class="field__opt">(opcional)</span></label>
+              <textarea id="f-msg" name="mensaje" rows="3"></textarea>
+            </div>
+            <div class="field--full form__footer">
+              <button class="btn btn--primary" type="submit">
+                <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                Enviar por WhatsApp
+              </button>
+              <p class="form__status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+
+        <aside class="visit" aria-label="Ubicación y horario" data-reveal>
+          <!-- Marcador de mapa en CSS. Para un mapa real, reemplaza .map por un <iframe> de Google Maps con title descriptivo -->
+          <div class="map" role="img" aria-label="Mapa ilustrativo de la ubicación de la clínica en Colonia Escalón">
+            <span class="map__pin" aria-hidden="true"><svg class="i"><use href="#i-pin"/></svg></span>
+          </div>
+          <ul class="visit__list">
+            <li>
+              <svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>
+              <span><strong>Dirección</strong>Calle La Mascota #123, Colonia Escalón, San Salvador</span>
+            </li>
+            <li>
+              <svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>
+              <span><strong>Horario</strong>Lun a vie 8:00 a. m. – 6:00 p. m.<br>Sábado 8:00 a. m. – 1:00 p. m.</span>
+            </li>
+            <li>
+              <svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>
+              <span><strong>Teléfono</strong><a href="tel:+50322000000">+503 2200-0000</a></span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: CTA final -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta__panel" data-reveal>
+          <h2 class="cta__title" id="cta-title">Tu próxima sonrisa <em class="serif">empieza con un mensaje</em></h2>
+          <p>Responde una persona real en menos de 15 minutos, en horario de atención.</p>
+          <a class="btn btn--light" href="https://wa.me/503XXXXXXXX?text=Hola%20C%C3%BAspide%2C%20quiero%20agendar%20mi%20valoraci%C3%B3n%20gratuita." target="_blank" rel="noopener">
+            <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Escribir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SECCIÓN: pie de página -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="brand brand--light" href="#top" aria-label="Cúspide Clínica Dental, volver al inicio">
+          <span class="brand__mark" aria-hidden="true"><svg class="i"><use href="#i-tooth"/></svg></span>
+          <span class="brand__name">Cúspide<span class="brand__sub">Clínica Dental</span></span>
+        </a>
+        <p>Odontología integral con diagnóstico digital y precios claros desde la primera cita.</p>
+        <ul class="social">
+          <li><a href="#" aria-label="Instagram de Cúspide Clínica Dental"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a href="#" aria-label="Facebook de Cúspide Clínica Dental"><svg class="i" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+          <li><a href="#" aria-label="TikTok de Cúspide Clínica Dental"><svg class="i" aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
+        </ul>
+      </div>
+      <nav aria-label="Pie de página">
+        <h2 class="site-footer__h">Explorar</h2>
+        <ul>
+          <li><a href="#servicios">Tratamientos</a></li>
+          <li><a href="#resultados">Resultados</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#precios">Precios</a></li>
+          <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="site-footer__h">Contacto</h2>
+        <ul>
+          <li>Calle La Mascota #123, Col. Escalón</li>
+          <li><a href="tel:+50322000000">+503 2200-0000</a></li>
+          <li><a href="mailto:citas@ejemplo.com">citas@ejemplo.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container site-footer__base">
+      <p>© <span id="year">2026</span> Cúspide Clínica Dental. Datos de ejemplo.</p>
+      <a href="#top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- SECCIÓN: botón flotante de WhatsApp -->
+  <a class="wa-float" href="https://wa.me/503XXXXXXXX?text=Hola%20C%C3%BAspide%2C%20quiero%20agendar%20una%20cita.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Escribir a Cúspide Clínica Dental por WhatsApp">
+    <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+    <span class="wa-float__label" aria-hidden="true">¿Agendamos?</span>
+  </a>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

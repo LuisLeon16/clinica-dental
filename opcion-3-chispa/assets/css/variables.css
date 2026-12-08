@@ -1,0 +1,102 @@
+/* ==========================================================================
+   VARIABLES · Chispa Estudio Dental (Opción 3: color con criterio profesional)
+   Solo tokens. Cambiar la marca = editar este archivo.
+   ========================================================================== */
+
+:root {
+  /* ---------- Color: base ---------- */
+  --c-bone:        #FFF8F0; /* fondo: hueso cálido, no blanco clínico */
+  --c-bone-2:      #F6ECDF; /* superficies alternas */
+  --c-card:        #FFFFFF; /* tarjetas sobre fondo hueso */
+  --c-plum:        #2A1433; /* texto y bloques oscuros: ciruela (17:1 sobre hueso) */
+  --c-plum-2:      #5A4361; /* texto secundario (7.6:1 sobre hueso) */
+  --c-line:        rgba(42, 20, 51, 0.14);
+
+  /* ---------- Color: bloques de marca ---------- */
+  --c-tangerine:   #FF6B3D; /* primario: CTA y bloques. Texto encima SIEMPRE ciruela (6:1) */
+  --c-tangerine-2: #F25521; /* hover */
+  --c-pool:        #1D6E8A; /* secundario: azul piscina. Texto blanco encima (5.8:1) */
+  --c-pool-soft:   #CFE8EF;
+  --c-bubble:      #FF9EC4; /* acento inesperado: rosa chicle. Texto ciruela encima (8.8:1) */
+  --c-lemon:       #FFD84D; /* acento de apoyo para stickers y temporizador. Texto ciruela (12:1) */
+  --c-on-dark:     #FFF8F0;
+  --c-on-dark-2:   rgba(255, 248, 240, 0.8);
+
+  --c-whatsapp:       #1A8D48;
+  --c-whatsapp-hover: #13703A;
+
+  /* ---------- Tipografía ---------- */
+  --font-display: "Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
+  --font-body:    "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --fs-xs:      0.8125rem;
+  --fs-sm:      0.9375rem;
+  --fs-base:    1.0625rem;
+  --fs-md:      1.25rem;
+  --fs-lg:      clamp(1.375rem, 1.15rem + 0.9vw, 1.875rem);
+  --fs-xl:      clamp(1.75rem, 1.3rem + 1.9vw, 2.75rem);
+  --fs-2xl:     clamp(2.25rem, 1.4rem + 3.6vw, 4.5rem);
+  --fs-display: clamp(3rem, 1.4rem + 7.2vw, 8.5rem);
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semi:    600;
+  --fw-bold:    700;
+  --fw-black:   750;
+
+  --lh-tight: 0.92;
+  --lh-snug:  1.1;
+  --lh-body:  1.6;
+
+  --tracking-display: -0.035em;
+
+  /* ---------- Espaciado (base 4px) ---------- */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  --section-y: clamp(4rem, 2.5rem + 6vw, 8rem);
+  --gutter:    1.25rem;
+  --container: 1240px;
+  --gap-bento: 0.75rem;
+
+  /* ---------- Formas: redondeadas y amables ---------- */
+  --r-sm:   14px;
+  --r-md:   24px;
+  --r-lg:   28px;
+  --r-pill: 999px;
+
+  /* ---------- Profundidad: sombras suaves teñidas de ciruela ---------- */
+  --shadow-1:    0 0 0 1px rgba(42, 20, 51, 0.06), 0 2px 6px rgba(42, 20, 51, 0.05);
+  --shadow-2:    0 0 0 1px rgba(42, 20, 51, 0.05), 0 18px 40px -22px rgba(42, 20, 51, 0.35);
+  --shadow-cta:  0 10px 24px -10px rgba(242, 85, 33, 0.55);
+  --border-soft: 1px solid rgba(42, 20, 51, 0.14);
+
+  /* ---------- Movimiento ---------- */
+  --ease-out:    cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast:    150ms;
+  --dur-base:    260ms;
+  --dur-reveal:  650ms;
+
+  --focus-ring: 0 0 0 3px var(--c-bone), 0 0 0 5px var(--c-pool);
+
+  --z-header: 50;
+  --z-float:  60;
+}
+
+@media (min-width: 768px) {
+  :root { --gutter: 1.5rem; --gap-bento: 1rem; }
+}
+
+@media (min-width: 1200px) {
+  :root { --gutter: 2rem; }
+}

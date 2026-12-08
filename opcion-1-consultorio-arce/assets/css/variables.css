@@ -1,0 +1,104 @@
+/* ==========================================================================
+   VARIABLES · Arce Consultorio Dental (Opción 1: editorial cálida)
+   Solo tokens. Cambiar la marca = editar este archivo.
+   ========================================================================== */
+
+:root {
+  /* ---------- Color: papel y tinta ---------- */
+  --c-cream:        #F6F1E9; /* fondo general: papel cálido, se aleja del blanco clínico */
+  --c-paper:        #FBF8F3; /* superficies elevadas: tarjetas, receta */
+  --c-sand:         #EDE4D6; /* bandas tintadas entre secciones */
+  --c-ink:          #1D1B18; /* texto principal (16:1 sobre crema) */
+  --c-ink-2:        #4A443C; /* texto secundario (8.6:1) */
+  --c-ink-3:        #5E574E; /* meta y notas al margen (6.3:1) */
+  --c-line:         rgba(29, 27, 24, 0.14);
+  --c-line-strong:  rgba(29, 27, 24, 0.28);
+
+  /* ---------- Color: marca ---------- */
+  --c-terra:        #B4461F; /* primario terracota: CTA, énfasis (4.9:1 sobre crema; blanco encima 5.5:1) */
+  --c-terra-deep:   #8E3415; /* hover y fondos oscuros */
+  --c-terra-soft:   #F3DCCF; /* fondos de acento suaves */
+  --c-sage:         #56664A; /* secundario salvia: datos, etiquetas (5.5:1 sobre crema) */
+  --c-sage-soft:    #DCE3D3;
+  --c-mustard:      #E2A93B; /* acento puntual: subrayado a mano, puntos de escala (decorativo) */
+  --c-on-dark:      #FBF8F3;
+  --c-on-dark-2:    rgba(251, 248, 243, 0.78);
+
+  --c-whatsapp:       #1A8D48;
+  --c-whatsapp-hover: #13703A;
+
+  /* ---------- Tipografía ---------- */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body:    "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --fs-xs:      0.8125rem;                                  /* 13 */
+  --fs-sm:      0.9375rem;                                  /* 15 */
+  --fs-base:    1.0625rem;                                  /* 17: lectura cómoda, tono editorial */
+  --fs-md:      1.1875rem;                                  /* 19 */
+  --fs-lg:      clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem);   /* 22 → 28 */
+  --fs-xl:      clamp(1.75rem, 1.35rem + 1.6vw, 2.625rem);  /* 28 → 42 */
+  --fs-2xl:     clamp(2.25rem, 1.5rem + 3vw, 3.75rem);      /* 36 → 60 */
+  --fs-display: clamp(2.75rem, 1.4rem + 5.8vw, 6.25rem);    /* 44 → 100 */
+  --fs-numeral: clamp(3.5rem, 2rem + 6vw, 7.5rem);          /* numerales romanos del pacto */
+
+  --fw-light:   300;
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semi:    600;
+  --fw-bold:    700;
+
+  --lh-tight: 1.02;
+  --lh-snug:  1.18;
+  --lh-body:  1.65;
+
+  --tracking-display: -0.03em;
+  --tracking-label:   0.16em;
+
+  /* ---------- Espaciado (base 4px) ---------- */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  --section-y: clamp(4.5rem, 3rem + 6vw, 9rem);
+  --gutter:    1.25rem;
+  --container: 1200px;
+  --measure:   38rem; /* ancho máximo de párrafo */
+
+  /* ---------- Formas: casi rectas, como papel impreso ---------- */
+  --r-xs:   4px;
+  --r-sm:   8px;
+  --r-md:   14px;
+  --r-pill: 999px;
+
+  /* ---------- Profundidad: papel sobre papel ---------- */
+  --shadow-paper: 0 1px 0 rgba(29, 27, 24, 0.06), 0 12px 32px -16px rgba(80, 50, 20, 0.28);
+  --shadow-lift:  0 1px 0 rgba(29, 27, 24, 0.06), 0 24px 48px -20px rgba(80, 50, 20, 0.35);
+
+  /* ---------- Movimiento ---------- */
+  --ease-out:   cubic-bezier(0.23, 1, 0.32, 1);
+  --dur-fast:   160ms;
+  --dur-base:   260ms;
+  --dur-reveal: 800ms;
+
+  --focus-ring: 0 0 0 3px var(--c-cream), 0 0 0 5px var(--c-terra);
+
+  --z-header: 50;
+  --z-float:  60;
+}
+
+@media (min-width: 768px) {
+  :root { --gutter: 2.25rem; }
+}
+
+@media (min-width: 1200px) {
+  :root { --gutter: 3rem; }
+}

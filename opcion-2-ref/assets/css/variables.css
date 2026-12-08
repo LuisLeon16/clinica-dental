@@ -1,0 +1,107 @@
+/* ==========================================================================
+   VARIABLES · Cúspide Clínica Dental
+   Solo tokens. Cambiar la marca = editar este archivo.
+   ========================================================================== */
+
+:root {
+  /* ---------- Color: marca ---------- */
+  --c-cobalt:        #2536C4; /* primario: botones, enlaces, acentos (8.1:1 sobre blanco) */
+  --c-cobalt-deep:   #18227F; /* hover de primario y fondos profundos */
+  --c-cobalt-night:  #0E1550; /* degradados oscuros */
+  --c-cobalt-soft:   #E7EAFC; /* fondos tintados, chips */
+  --c-cobalt-mist:   #F3F4FC; /* fondo general de la página */
+
+  /* ---------- Color: neutros (esmalte / tinta) ---------- */
+  --c-enamel:        #FFFFFF; /* superficies: tarjetas */
+  --c-ink:           #0F1533; /* texto principal */
+  --c-ink-2:         #3B4266; /* texto secundario */
+  --c-ink-3:         #565D80; /* texto terciario / meta (≥ 5.5:1 sobre mist) */
+  --c-line:          rgba(15, 21, 51, 0.10);
+  --c-line-strong:   rgba(15, 21, 51, 0.18);
+  --c-on-dark:       #FFFFFF;
+  --c-on-dark-2:     rgba(255, 255, 255, 0.78);
+
+  /* ---------- Color: acento y semánticos ---------- */
+  --c-amber:         #F0AE3A; /* acento cálido: estrellas, detalles (solo decorativo) */
+  --c-success:       #13795B;
+  --c-whatsapp:      #1A8D48; /* verde WhatsApp oscurecido para contraste AA del ícono */
+  --c-whatsapp-hover:#13703A;
+
+  /* ---------- Tipografía ---------- */
+  --font-sans:  "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+
+  /* Escala 1.25 fluida (mobile → desktop) */
+  --fs-xs:      0.75rem;                                   /* 12 */
+  --fs-sm:      0.875rem;                                  /* 14 */
+  --fs-base:    1rem;                                      /* 16 */
+  --fs-md:      1.125rem;                                  /* 18 */
+  --fs-lg:      clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);    /* 20 → 24 */
+  --fs-xl:      clamp(1.5rem, 1.2rem + 1.2vw, 2rem);       /* 24 → 32 */
+  --fs-2xl:     clamp(1.875rem, 1.3rem + 2.4vw, 3rem);     /* 30 → 48 */
+  --fs-display: clamp(2.5rem, 1.6rem + 4.2vw, 4.75rem);    /* 40 → 76 */
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semi:    600;
+  --fw-bold:    700;
+
+  --lh-tight: 1.05;
+  --lh-snug:  1.25;
+  --lh-body:  1.6;
+
+  --tracking-tight: -0.025em;
+  --tracking-label: 0.14em;
+
+  /* ---------- Espaciado (base 4px) ---------- */
+  --space-1:  0.25rem;  /* 4 */
+  --space-2:  0.5rem;   /* 8 */
+  --space-3:  0.75rem;  /* 12 */
+  --space-4:  1rem;     /* 16 */
+  --space-5:  1.25rem;  /* 20 */
+  --space-6:  1.5rem;   /* 24 */
+  --space-8:  2rem;     /* 32 */
+  --space-10: 2.5rem;   /* 40 */
+  --space-12: 3rem;     /* 48 */
+  --space-16: 4rem;     /* 64 */
+  --space-20: 5rem;     /* 80 */
+  --space-24: 6rem;     /* 96 */
+
+  --section-y: clamp(4rem, 3rem + 5vw, 7.5rem);  /* aire vertical entre secciones */
+  --gutter:    1.25rem;                          /* margen lateral (crece por breakpoint) */
+  --container: 1200px;
+
+  /* ---------- Formas ---------- */
+  --r-sm:   10px;
+  --r-md:   18px;
+  --r-lg:   28px;
+  --r-xl:   40px;
+  --r-pill: 999px;
+
+  /* ---------- Profundidad: sombras suaves en capas ---------- */
+  --shadow-1: 0 0 0 1px rgba(15, 21, 51, 0.06), 0 1px 2px -1px rgba(15, 21, 51, 0.06), 0 2px 6px rgba(15, 21, 51, 0.04);
+  --shadow-2: 0 0 0 1px rgba(15, 21, 51, 0.05), 0 8px 24px -8px rgba(24, 34, 127, 0.18), 0 2px 6px rgba(15, 21, 51, 0.05);
+  --shadow-3: 0 24px 60px -20px rgba(24, 34, 127, 0.35);
+
+  /* ---------- Movimiento ---------- */
+  --ease-out:    cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --dur-fast:    160ms;
+  --dur-base:    240ms;
+  --dur-reveal:  700ms;
+
+  /* ---------- Foco ---------- */
+  --focus-ring: 0 0 0 3px var(--c-enamel), 0 0 0 5px var(--c-cobalt);
+
+  /* ---------- Capas ---------- */
+  --z-header: 50;
+  --z-float:  60;
+}
+
+@media (min-width: 768px) {
+  :root { --gutter: 2rem; }
+}
+
+@media (min-width: 1200px) {
+  :root { --gutter: 2.5rem; }
+}

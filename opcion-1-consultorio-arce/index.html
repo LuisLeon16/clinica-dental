@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arce · Consultorio Dental familiar en San Salvador</title>
+  <meta name="description" content="Consultorio dental familiar en Colonia San Benito. Primero hablamos, luego revisamos. Limpiezas, resinas, endodoncia, ortodoncia e implantes. Escríbenos por WhatsApp.">
+  <meta name="theme-color" content="#F6F1E9">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23B4461F'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' text-anchor='middle' fill='%23FBF8F3'%3EA%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- SECCIÓN: sprite de íconos SVG -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 11V5.5a1.5 1.5 0 013 0V11M11 10V4a1.5 1.5 0 013 0v6M14 10V5.5a1.5 1.5 0 013 0V13c0 4.4-2.8 8-7 8-2.6 0-4.3-1.3-5.7-3.6L2.6 14.6a1.5 1.5 0 012.5-1.6L8 16V11"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3H3zM5 11h14"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.5 4h3l1.8 4.6-2.1 1.4a11 11 0 005.8 5.8l1.4-2.1L20 15.5v3a2 2 0 01-2.2 2A16.5 16.5 0 013.5 6.2 2 2 0 015.5 4z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 3.2a8.8 8.8 0 00-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1012 3.2z"/><path fill="currentColor" stroke="none" d="M9 8.2c.2-.4.5-.4.8-.4h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.4.7 1.6 2 2.9 2.5.3.1.4.1.6-.1l.6-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4 0 .3 0 1-.5 1.5-.5.5-1.4.8-2.1.7-1-.1-2.8-.8-4.3-2.3S8.6 11.2 8.5 10.2c-.1-.8.2-1.6.5-2z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14a4 4 0 00-4 4v2H7.5v3.5H10V21h3.5v-6.5H16l.5-3.5h-3V9c0-.3.2-.5.5-.5z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <!-- Ilustraciones de sonrisa (respaldo de la galería de casos cuando no hay fotos) -->
+    <clipPath id="mouth-clip"><path d="M20 118 Q200 -6 380 118 Q200 236 20 118Z"/></clipPath>
+    <symbol id="smile-aligned" viewBox="0 0 400 240">
+      <path fill="#C4596A" stroke="none" d="M2 118 Q200 -44 398 118 Q200 274 2 118Z"/>
+      <path fill="#3E1218" stroke="none" d="M20 118 Q200 -6 380 118 Q200 236 20 118Z"/>
+      <g clip-path="url(#mouth-clip)">
+        <path fill="#D9707A" stroke="none" d="M20 120 Q200 14 380 120 L380 128 Q200 46 20 128Z"/>
+        <g opacity=".85"><rect x="99" y="146" width="32" height="32" rx="9"/><rect x="133" y="148" width="32" height="32" rx="9"/><rect x="167" y="149" width="32" height="32" rx="9"/><rect x="201" y="149" width="32" height="32" rx="9"/><rect x="235" y="148" width="32" height="32" rx="9"/><rect x="269" y="146" width="32" height="32" rx="9"/></g>
+        <rect x="59" y="100" width="28" height="44" rx="11"/><rect x="89" y="88" width="32" height="54" rx="11"/><rect x="123" y="80" width="34" height="62" rx="11"/><rect x="159" y="74" width="40" height="70" rx="12"/><rect x="201" y="74" width="40" height="70" rx="12"/><rect x="243" y="80" width="34" height="62" rx="11"/><rect x="279" y="88" width="32" height="54" rx="11"/><rect x="313" y="100" width="28" height="44" rx="11"/>
+      </g>
+    </symbol>
+    <symbol id="smile-crooked" viewBox="0 0 400 240">
+      <path fill="#C4596A" stroke="none" d="M2 118 Q200 -44 398 118 Q200 274 2 118Z"/>
+      <path fill="#3E1218" stroke="none" d="M20 118 Q200 -6 380 118 Q200 236 20 118Z"/>
+      <g clip-path="url(#mouth-clip)">
+        <path fill="#D9707A" stroke="none" d="M20 120 Q200 14 380 120 L380 128 Q200 46 20 128Z"/>
+        <g opacity=".85"><rect x="99" y="148" width="32" height="32" rx="9" transform="rotate(8 115 164)"/><rect x="131" y="146" width="32" height="32" rx="9"/><rect x="169" y="152" width="32" height="32" rx="9" transform="rotate(-10 185 168)"/><rect x="199" y="147" width="32" height="32" rx="9" transform="rotate(12 215 163)"/><rect x="237" y="150" width="32" height="32" rx="9"/><rect x="269" y="146" width="32" height="32" rx="9" transform="rotate(-6 285 162)"/></g>
+        <rect x="59" y="100" width="28" height="44" rx="11"/><rect x="91" y="92" width="32" height="54" rx="11" transform="rotate(7 107 119)"/><rect x="127" y="84" width="34" height="62" rx="11" transform="rotate(-11 144 115)"/><rect x="157" y="80" width="40" height="70" rx="12" transform="rotate(6 177 115)"/><rect x="199" y="76" width="40" height="70" rx="12" transform="rotate(-8 219 111)"/><rect x="241" y="84" width="34" height="62" rx="11" transform="rotate(12 258 115)"/><rect x="279" y="88" width="32" height="54" rx="11"/><rect x="313" y="100" width="28" height="44" rx="11" transform="rotate(-5 327 122)"/>
+      </g>
+    </symbol>
+    <symbol id="smile-gap" viewBox="0 0 400 240">
+      <path fill="#C4596A" stroke="none" d="M2 118 Q200 -44 398 118 Q200 274 2 118Z"/>
+      <path fill="#3E1218" stroke="none" d="M20 118 Q200 -6 380 118 Q200 236 20 118Z"/>
+      <g clip-path="url(#mouth-clip)">
+        <path fill="#D9707A" stroke="none" d="M20 120 Q200 14 380 120 L380 128 Q200 46 20 128Z"/>
+        <g opacity=".85"><rect x="99" y="146" width="32" height="32" rx="9"/><rect x="133" y="148" width="32" height="32" rx="9"/><rect x="167" y="149" width="32" height="32" rx="9"/><rect x="201" y="149" width="32" height="32" rx="9"/><rect x="235" y="148" width="32" height="32" rx="9"/><rect x="269" y="146" width="32" height="32" rx="9"/></g>
+        <rect x="59" y="100" width="28" height="44" rx="11"/><rect x="89" y="88" width="32" height="54" rx="11"/><rect x="159" y="74" width="40" height="70" rx="12"/><rect x="201" y="74" width="40" height="70" rx="12"/><rect x="243" y="80" width="34" height="62" rx="11"/><rect x="279" y="88" width="32" height="54" rx="11"/><rect x="313" y="100" width="28" height="44" rx="11"/>
+      </g>
+    </symbol>
+    <symbol id="smile-chipped" viewBox="0 0 400 240">
+      <path fill="#C4596A" stroke="none" d="M2 118 Q200 -44 398 118 Q200 274 2 118Z"/>
+      <path fill="#3E1218" stroke="none" d="M20 118 Q200 -6 380 118 Q200 236 20 118Z"/>
+      <g clip-path="url(#mouth-clip)">
+        <path fill="#D9707A" stroke="none" d="M20 120 Q200 14 380 120 L380 128 Q200 46 20 128Z"/>
+        <g opacity=".85"><rect x="99" y="146" width="32" height="32" rx="9"/><rect x="133" y="148" width="32" height="32" rx="9"/><rect x="167" y="149" width="32" height="32" rx="9"/><rect x="201" y="149" width="32" height="32" rx="9"/><rect x="235" y="148" width="32" height="32" rx="9"/><rect x="269" y="146" width="32" height="32" rx="9"/></g>
+        <rect x="59" y="100" width="28" height="40" rx="11"/><rect x="89" y="88" width="32" height="44" rx="11"/><rect x="123" y="80" width="34" height="58" rx="11"/><path d="M171 74h16a12 12 0 0112 12v40l-8 6-10-4-10 8-10-6V86a12 12 0 0110-12z"/><rect x="201" y="74" width="40" height="56" rx="12"/><rect x="243" y="80" width="34" height="50" rx="11"/><rect x="279" y="88" width="32" height="54" rx="11"/><rect x="313" y="100" width="28" height="38" rx="11"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- SECCIÓN: encabezado -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Arce Consultorio Dental, ir al inicio">
+        <span class="brand__word">Arce</span>
+        <span class="brand__meta">Consultorio dental<br>desde 1998</span>
+      </a>
+
+      <nav class="nav" id="menu" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a href="#tratamientos">Tratamientos</a></li>
+          <li><a href="#casos">Casos</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#primera-visita">Primera visita</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+          <li><a href="#visitanos">Ubicación</a></li>
+        </ul>
+        <a class="btn btn--terra btn--sm" href="https://wa.me/503XXXXXXXX?text=Hola%20Dra.%20Arce%2C%20quisiera%20agendar%20una%20cita." target="_blank" rel="noopener">
+          <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Escribir
+        </a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <svg class="i i--open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="i i--close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- SECCIÓN: portada (texto + foto en arco + receta) -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="kicker" data-reveal>Consultorio familiar · San Benito</p>
+          <h1 class="hero__title" id="hero-title" data-reveal>
+            Volver al dentista no tendría que dar
+            <span class="scribble">miedo.<svg class="scribble__line" viewBox="0 0 220 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16c30-8 64-11 104-9 34 2 70 6 108 1"/></svg></span>
+          </h1>
+          <p class="hero__lead" data-reveal>Dos sillones, cero prisa y una doctora que te explica todo antes de empezar.</p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--terra" href="https://wa.me/503XXXXXXXX?text=Hola%20Dra.%20Arce%2C%20quisiera%20agendar%20una%20cita." target="_blank" rel="noopener">
+              <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Agendar por WhatsApp
+            </a>
+            <a class="link-arrow" href="#casos">Ver casos reales <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <dl class="ledger" data-reveal>
+            <div><dt>Años atendiendo</dt><dd>27</dd></div>
+            <div><dt>Familias que regresan</dt><dd>3 gen.</dd></div>
+            <div><dt>Reseñas en Google</dt><dd>4.9 <span class="ledger__star" aria-hidden="true">★</span></dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__visual" data-reveal>
+          <!-- Foto principal: guarda assets/img/consultorio.jpg. Si no existe, se muestra el marco ilustrado. -->
+          <div class="arch-photo" role="img" aria-label="La Dra. Elena Arce conversando con una paciente en el consultorio">
+            <img class="media" src="assets/img/consultorio.jpg" alt="" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+            <span class="arch-photo__mark" aria-hidden="true">Arce</span>
+          </div>
+          <aside class="rx" aria-labelledby="rx-title">
+            <div class="rx__head">
+              <span class="rx__symbol" aria-hidden="true">℞</span>
+              <h2 class="rx__title" id="rx-title">Para tu primera visita</h2>
+            </div>
+            <ol class="rx__list">
+              <li>Cuéntanos qué te da miedo.</li>
+              <li>Si levantas la mano, paramos.</li>
+              <li>Nadie te va a regañar.</li>
+            </ol>
+            <p class="rx__sign">Elena Arce</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: tratamientos (tabla con reserva directa) -->
+    <section class="section section--sand treatments" id="tratamientos" aria-labelledby="tr-title">
+      <div class="container">
+        <header class="split-head">
+          <div>
+            <p class="kicker" data-reveal>Tratamientos</p>
+            <h2 class="h-section" id="tr-title" data-reveal>Lo que hacemos, <em>dicho con honestidad</em></h2>
+          </div>
+          <p class="lead" data-reveal>Cuántas visitas toma, cuánta molestia suele causar y cuánto cuesta. Toca <strong>Reservar</strong> y te escribimos por WhatsApp.</p>
+        </header>
+
+        <div class="table-wrap" data-reveal>
+          <table class="tr-table">
+            <caption class="sr-only">Tratamientos con visitas, nivel de molestia, precio de referencia y botón de reserva</caption>
+            <thead>
+              <tr>
+                <th scope="col">Tratamiento</th>
+                <th scope="col">Visitas</th>
+                <th scope="col">Molestia</th>
+                <th scope="col">Desde</th>
+                <th scope="col"><span class="sr-only">Reservar</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Limpieza profunda</th>
+                <td data-label="Visitas">1</td>
+                <td data-label="Molestia"><span class="ache" data-level="1" role="img" aria-label="Molestia muy baja, 1 de 5"><i></i><i></i><i></i><i></i><i></i></span></td>
+                <td data-label="Desde" class="price">$40</td>
+                <td class="book"><a class="btn-book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola Dra. Arce, quiero agendar: Limpieza profunda. ¿Qué horarios tienen?" aria-label="Reservar limpieza profunda por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Resinas (calzas)</th>
+                <td data-label="Visitas">1</td>
+                <td data-label="Molestia"><span class="ache" data-level="2" role="img" aria-label="Molestia baja, 2 de 5"><i></i><i></i><i></i><i></i><i></i></span></td>
+                <td data-label="Desde" class="price">$35</td>
+                <td class="book"><a class="btn-book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola Dra. Arce, quiero agendar: Resinas (calzas). ¿Qué horarios tienen?" aria-label="Reservar resinas por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Endodoncia</th>
+                <td data-label="Visitas">1 – 2</td>
+                <td data-label="Molestia"><span class="ache" data-level="3" role="img" aria-label="Molestia moderada, 3 de 5"><i></i><i></i><i></i><i></i><i></i></span></td>
+                <td data-label="Desde" class="price">$180</td>
+                <td class="book"><a class="btn-book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola Dra. Arce, quiero agendar: Endodoncia. ¿Qué horarios tienen?" aria-label="Reservar endodoncia por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Coronas</th>
+                <td data-label="Visitas">2</td>
+                <td data-label="Molestia"><span class="ache" data-level="2" role="img" aria-label="Molestia baja, 2 de 5"><i></i><i></i><i></i><i></i><i></i></span></td>
+                <td data-label="Desde" class="price">$320</td>
+                <td class="book"><a class="btn-book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola Dra. Arce, quiero agendar: Coronas. ¿Qué horarios tienen?" aria-label="Reservar coronas por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Ortodoncia</th>
+                <td data-label="Visitas">Mensual</td>
+                <td data-label="Molestia"><span class="ache" data-level="2" role="img" aria-label="Molestia baja, 2 de 5"><i></i><i></i><i></i><i></i><i></i></span></td>
+                <td data-label="Desde" class="price">$60/mes</td>
+                <td class="book"><a class="btn-book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola Dra. Arce, quiero agendar: Ortodoncia. ¿Qué horarios tienen?" aria-label="Reservar ortodoncia por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Implantes</th>
+                <td data-label="Visitas">3 – 4</td>
+                <td data-label="Molestia"><span class="ache" data-level="3" role="img" aria-label="Molestia moderada, 3 de 5"><i></i><i></i><i></i><i></i><i></i></span></td>
+                <td data-label="Desde" class="price">$900</td>
+                <td class="book"><a class="btn-book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola Dra. Arce, quiero agendar una valoración para: Implantes. ¿Qué horarios tienen?" aria-label="Reservar implantes por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Blanqueamiento</th>
+                <td data-label="Visitas">1 – 2</td>
+                <td data-label="Molestia"><span class="ache" data-level="1" role="img" aria-label="Molestia muy baja, 1 de 5"><i></i><i></i><i></i><i></i><i></i></span></td>
+                <td data-label="Desde" class="price">$170</td>
+                <td class="book"><a class="btn-book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola Dra. Arce, quiero agendar: Blanqueamiento. ¿Qué horarios tienen?" aria-label="Reservar blanqueamiento por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Odontopediatría</th>
+                <td data-label="Visitas">Cada 6 meses</td>
+                <td data-label="Molestia"><span class="ache" data-level="1" role="img" aria-label="Molestia muy baja, 1 de 5"><i></i><i></i><i></i><i></i><i></i></span></td>
+                <td data-label="Desde" class="price">$30</td>
+                <td class="book"><a class="btn-book" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20agendar%20una%20cita." data-wa="Hola Dra. Arce, quiero agendar una cita para mi hijo/a (odontopediatría). ¿Qué horarios tienen?" aria-label="Reservar odontopediatría por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: casos antes / después -->
+    <section class="section cases" id="casos" aria-labelledby="cases-title">
+      <div class="container">
+        <header class="split-head">
+          <div>
+            <p class="kicker" data-reveal>Casos del consultorio</p>
+            <h2 class="h-section" id="cases-title" data-reveal>El trabajo <em>habla por nosotros</em></h2>
+          </div>
+          <p class="lead" data-reveal>Desliza sobre cada caso para comparar el antes y el después.</p>
+        </header>
+        <div class="filters" role="group" aria-label="Filtrar casos por tratamiento" data-reveal>
+          <button class="filter" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="filter" type="button" data-filter="estetica" aria-pressed="false">Estética</button>
+          <button class="filter" type="button" data-filter="ortodoncia" aria-pressed="false">Ortodoncia</button>
+          <button class="filter" type="button" data-filter="implantes" aria-pressed="false">Implantes y restauración</button>
+        </div>
+        <p class="sr-only" id="cases-status" aria-live="polite"></p>
+
+        <!-- Cada caso acepta fotos reales: guarda assets/img/casos/caso-N-antes.jpg y caso-N-despues.jpg.
+             Si no existen, se muestra la ilustración SVG automáticamente. -->
+        <ul class="cases__grid">
+          <li class="case" data-cat="estetica" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: dientes con tono amarillento">
+                  <img class="media" src="assets/img/casos/caso-1-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--stained" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: dientes blancos y luminosos">
+                  <img class="media" src="assets/img/casos/caso-1-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después del blanqueamiento">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Estética</p>
+                <h3 class="case__title">Blanqueamiento en consultorio</h3>
+                <p class="case__meta">2 sesiones · Dra. Elena Arce</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20blanqueamiento." data-wa="Hola, vi el caso de blanqueamiento en su página y quiero un resultado así. ¿Me dan información?" target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="case" data-cat="ortodoncia" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: dientes apiñados y girados">
+                  <img class="media" src="assets/img/casos/caso-2-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--dull" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-crooked"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: dientes alineados">
+                  <img class="media" src="assets/img/casos/caso-2-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de los alineadores">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Ortodoncia</p>
+                <h3 class="case__title">Alineadores transparentes</h3>
+                <p class="case__meta">14 meses · Dra. Lucía Paredes</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20alineadores." data-wa="Hola, vi el caso de alineadores transparentes en su página y quiero un resultado así. ¿Me dan información?" target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="case" data-cat="implantes" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: espacio por una pieza perdida">
+                  <img class="media" src="assets/img/casos/caso-3-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--dull" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-gap"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: pieza reemplazada con implante, sonrisa completa">
+                  <img class="media" src="assets/img/casos/caso-3-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después del implante">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Implantes</p>
+                <h3 class="case__title">Implante unitario con corona</h3>
+                <p class="case__meta">4 meses · Dr. Martín Arce</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20implantes." data-wa="Hola, vi el caso de implante dental en su página y quiero información para mi caso." target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="case" data-cat="estetica" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: bordes desgastados y dientes de distinto largo">
+                  <img class="media" src="assets/img/casos/caso-4-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--dull" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-chipped"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: carillas con bordes parejos">
+                  <img class="media" src="assets/img/casos/caso-4-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de las carillas">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Estética</p>
+                <h3 class="case__title">Carillas de resina</h3>
+                <p class="case__meta">2 citas · Dra. Elena Arce</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20carillas." data-wa="Hola, vi el caso de carillas en su página y quiero un resultado así. ¿Me dan información?" target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="case" data-cat="ortodoncia" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: dientes desalineados con manchas leves">
+                  <img class="media" src="assets/img/casos/caso-5-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--stained" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-crooked"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: dientes alineados y más claros">
+                  <img class="media" src="assets/img/casos/caso-5-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después de los brackets">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Ortodoncia</p>
+                <h3 class="case__title">Brackets estéticos + blanqueamiento</h3>
+                <p class="case__meta">18 meses · Dra. Lucía Paredes</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20brackets." data-wa="Hola, vi el caso de brackets estéticos en su página y quiero información para mi caso." target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="case" data-cat="implantes" data-reveal>
+            <figure class="case__card">
+              <div class="case__compare">
+                <div class="case__layer" role="img" aria-label="Antes: pieza perdida y tono opaco">
+                  <img class="media" src="assets/img/casos/caso-6-antes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile smile--stained" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-gap"/></svg>
+                </div>
+                <div class="case__layer case__layer--after" role="img" aria-label="Después: puente fijo, sonrisa completa y uniforme">
+                  <img class="media" src="assets/img/casos/caso-6-despues.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <svg class="smile" viewBox="0 0 400 240" aria-hidden="true"><use href="#smile-aligned"/></svg>
+                </div>
+                <span class="case__tag">Antes</span><span class="case__tag case__tag--after">Después</span>
+                <span class="case__handle" aria-hidden="true"></span>
+                <input class="case__range" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después del puente fijo">
+              </div>
+              <figcaption class="case__info">
+                <p class="case__cat">Restauración</p>
+                <h3 class="case__title">Puente fijo de porcelana</h3>
+                <p class="case__meta">3 semanas · Dr. Martín Arce</p>
+                <a class="case__cta" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20puentes%20y%20coronas." data-wa="Hola, vi el caso de puente fijo en su página y quiero información para mi caso." target="_blank" rel="noopener">Quiero un resultado así <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+        <p class="cases__note" data-reveal>Ilustraciones de referencia. Sustitúyelas por fotografías reales de pacientes, siempre con su consentimiento firmado.</p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: equipo (tarjetas interactivas) -->
+    <section class="section section--sand team" id="equipo" aria-labelledby="team-title">
+      <div class="container">
+        <header class="split-head">
+          <div>
+            <p class="kicker" data-reveal>Equipo</p>
+            <h2 class="h-section" id="team-title" data-reveal>Las manos que <em>te van a cuidar</em></h2>
+          </div>
+          <p class="lead" data-reveal>Toca el <strong>+</strong> para conocer a cada especialista y agendar directamente con él o ella.</p>
+        </header>
+
+        <!-- Fotos: guarda assets/img/equipo/<nombre>.jpg. Si no existen, se muestra el retrato de respaldo. -->
+        <ul class="team__grid">
+          <li class="member" data-reveal>
+            <article class="member__card">
+              <div class="member__visual">
+                <div class="member__media" role="img" aria-label="Retrato de la Dra. Elena Arce, fundadora del consultorio">
+                  <img class="media" src="assets/img/equipo/elena-arce.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <span class="member__initials" aria-hidden="true">E</span>
+                </div>
+                <div class="member__more" id="perfil-ea">
+                  <ul class="member__facts">
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>27 años de práctica</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Odontología general y estética</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Pacientes con ansiedad dental</li>
+                  </ul>
+                  <a class="btn btn--paper btn--sm" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quisiera%20agendar%20con%20la%20Dra.%20Elena%20Arce." data-wa="Hola, quisiera agendar una cita con la Dra. Elena Arce." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Agendar con ella</a>
+                </div>
+              </div>
+              <div class="member__body">
+                <p class="member__role">Fundadora · General y estética</p>
+                <h3 class="member__name">Dra. Elena Arce</h3>
+                <button class="member__toggle" type="button" aria-expanded="false" aria-controls="perfil-ea" aria-label="Ver perfil de la Dra. Elena Arce"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></button>
+              </div>
+            </article>
+          </li>
+          <li class="member" data-reveal>
+            <article class="member__card">
+              <div class="member__visual">
+                <div class="member__media" role="img" aria-label="Retrato del Dr. Martín Arce, endodoncista">
+                  <img class="media" src="assets/img/equipo/martin-arce.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <span class="member__initials" aria-hidden="true">M</span>
+                </div>
+                <div class="member__more" id="perfil-ma">
+                  <ul class="member__facts">
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>11 años de práctica</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Endodoncia con microscopio</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Coronas e implantes</li>
+                  </ul>
+                  <a class="btn btn--paper btn--sm" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quisiera%20agendar%20con%20el%20Dr.%20Mart%C3%ADn%20Arce." data-wa="Hola, quisiera agendar una cita con el Dr. Martín Arce." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Agendar con él</a>
+                </div>
+              </div>
+              <div class="member__body">
+                <p class="member__role">Endodoncia y restauración</p>
+                <h3 class="member__name">Dr. Martín Arce</h3>
+                <button class="member__toggle" type="button" aria-expanded="false" aria-controls="perfil-ma" aria-label="Ver perfil del Dr. Martín Arce"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></button>
+              </div>
+            </article>
+          </li>
+          <li class="member" data-reveal>
+            <article class="member__card">
+              <div class="member__visual">
+                <div class="member__media" role="img" aria-label="Retrato de la Dra. Lucía Paredes, ortodoncista">
+                  <img class="media" src="assets/img/equipo/lucia-paredes.jpg" alt="" loading="lazy" onload="this.classList.add('is-loaded')" onerror="this.remove()">
+                  <span class="member__initials" aria-hidden="true">L</span>
+                </div>
+                <div class="member__more" id="perfil-lp">
+                  <ul class="member__facts">
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>9 años de práctica</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Brackets y alineadores</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Ortodoncia para adultos</li>
+                  </ul>
+                  <a class="btn btn--paper btn--sm" href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quisiera%20agendar%20con%20la%20Dra.%20Luc%C3%ADa%20Paredes." data-wa="Hola, quisiera agendar una cita con la Dra. Lucía Paredes (ortodoncia)." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>Agendar con ella</a>
+                </div>
+              </div>
+              <div class="member__body">
+                <p class="member__role">Ortodoncia</p>
+                <h3 class="member__name">Dra. Lucía Paredes</h3>
+                <button class="member__toggle" type="button" aria-expanded="false" aria-controls="perfil-lp" aria-label="Ver perfil de la Dra. Lucía Paredes"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></button>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: cómo trabajamos (acuerdos breves) -->
+    <section class="section pacto" id="pacto" aria-labelledby="pacto-title">
+      <div class="container">
+        <header class="split-head">
+          <div>
+            <p class="kicker" data-reveal>Cómo trabajamos</p>
+            <h2 class="h-section" id="pacto-title" data-reveal>Cuatro acuerdos <em>en cada cita</em></h2>
+          </div>
+        </header>
+        <ol class="pacto__grid">
+          <li class="pact" data-reveal><span class="pact__num" aria-hidden="true">I</span><h3>Primero hablamos</h3><p>Sentados frente a frente, antes de revisar.</p></li>
+          <li class="pact" data-reveal><span class="pact__num" aria-hidden="true">II</span><h3>Ves lo que vemos</h3><p>Cámara intraoral en pantalla.</p></li>
+          <li class="pact pact--hand" data-reveal><span class="pact__num" aria-hidden="true">III</span><h3>La mano es un alto</h3><p>Levántala y paramos.</p><svg class="pact__hand" aria-hidden="true"><use href="#i-hand"/></svg></li>
+          <li class="pact" data-reveal><span class="pact__num" aria-hidden="true">IV</span><h3>Opciones, no sermones</h3><p>Dos caminos con su costo. Tú decides.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: primera visita minuto a minuto -->
+    <section class="section section--ink visit" id="primera-visita" aria-labelledby="visit-title">
+      <div class="container">
+        <header class="split-head split-head--dark">
+          <div>
+            <p class="kicker kicker--light" data-reveal>Primera visita</p>
+            <h2 class="h-section" id="visit-title" data-reveal>Cuarenta y cinco minutos, <em>sin sorpresas</em></h2>
+          </div>
+        </header>
+        <ol class="timeline">
+          <li data-reveal><span class="timeline__min">00′</span><h3>Llegas</h3><p>Sin formularios largos.</p></li>
+          <li data-reveal><span class="timeline__min">05′</span><h3>Conversamos</h3><p>Qué te trae y qué te preocupa.</p></li>
+          <li data-reveal><span class="timeline__min">15′</span><h3>Revisamos</h3><p>Con la cámara en pantalla.</p></li>
+          <li data-reveal><span class="timeline__min">30′</span><h3>Te explicamos</h3><p>Qué está bien y qué tratar.</p></li>
+          <li data-reveal><span class="timeline__min">40′</span><h3>Opciones</h3><p>Costos por escrito.</p></li>
+          <li data-reveal><span class="timeline__min">45′</span><h3>Te vas</h3><p>Sin compromiso.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: testimonios -->
+    <section class="section voices" aria-labelledby="voices-title">
+      <div class="container">
+        <h2 class="sr-only" id="voices-title">Lo que dicen nuestros pacientes</h2>
+        <div class="voices__grid">
+          <figure class="voice voice--lead" data-reveal>
+            <blockquote><p>«Tenía doce años sin ir. Lo primero que me dijo la doctora fue: “qué bueno que viniste”.»</p></blockquote>
+            <figcaption>Mauricio L. · paciente desde 2021</figcaption>
+          </figure>
+          <div class="voices__side">
+            <figure class="voice" data-reveal>
+              <blockquote><p>«Me mostró la caries en pantalla antes de tocar nada.»</p></blockquote>
+              <figcaption>Andrea V. · paciente desde 2019</figcaption>
+            </figure>
+            <figure class="voice" data-reveal>
+              <blockquote><p>«Atiende a mi mamá, a mí y ahora a mis hijos.»</p></blockquote>
+              <figcaption>Carolina M. · paciente desde 2004</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: preguntas frecuentes -->
+    <section class="section section--sand faq" id="preguntas" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <header class="faq__head">
+          <p class="kicker" data-reveal>Preguntas</p>
+          <h2 class="h-section" id="faq-title" data-reveal>Las que <em>da pena</em> hacer</h2>
+        </header>
+        <div class="faq__list">
+          <details class="faq__item" data-reveal>
+            <summary>¿Me van a regañar si llevo años sin ir?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>No. Empezamos desde donde estés.</p>
+          </details>
+          <details class="faq__item" data-reveal>
+            <summary>¿Puedo saber el costo antes de empezar?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>Sí. Te damos las opciones con su costo por escrito y decides con calma.</p>
+          </details>
+          <details class="faq__item" data-reveal>
+            <summary>¿Qué pasa si me da ansiedad en la silla?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>Paramos, respiramos y, si hace falta, dividimos el tratamiento en citas más cortas.</p>
+          </details>
+          <details class="faq__item" data-reveal>
+            <summary>¿Puedo llevar a mi hijo a mi misma cita?<svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <p>Claro. Solo avísanos para reservar el tiempo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: visítanos (ubicación, horario, CTA) -->
+    <section class="section visit-us" id="visitanos" aria-labelledby="visitus-title">
+      <div class="container visit-us__grid">
+        <div class="visit-us__copy">
+          <p class="kicker" data-reveal>Visítanos</p>
+          <h2 class="h-display" id="visitus-title" data-reveal>Escríbenos cuando <em>estés listo.</em></h2>
+          <a class="btn btn--terra btn--lg" href="https://wa.me/503XXXXXXXX?text=Hola%20Dra.%20Arce%2C%20tengo%20una%20pregunta%20antes%20de%20agendar." target="_blank" rel="noopener" data-reveal>
+            <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Escribir por WhatsApp
+          </a>
+        </div>
+        <div class="card-address" data-reveal>
+          <div class="map" role="img" aria-label="Mapa ilustrativo: el consultorio está en Calle El Mirador, Colonia San Benito">
+            <span class="map__pin" aria-hidden="true"><svg class="i"><use href="#i-pin"/></svg></span>
+            <span class="map__label" aria-hidden="true">Arce</span>
+          </div>
+          <dl class="address">
+            <div><dt><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Dirección</dt><dd>Calle El Mirador #48, Col. San Benito, San Salvador</dd></div>
+            <div><dt><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>Horario</dt><dd>Lun a vie 8:00 a. m. – 7:00 p. m.<br>Sáb 8:00 a. m. – 12:00 m.</dd></div>
+            <div><dt><svg class="i" aria-hidden="true"><use href="#i-car"/></svg>Cómo llegar</dt><dd>Parqueo frente al consultorio, sin gradas.</dd></div>
+            <div><dt><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Teléfono</dt><dd><a href="tel:+50322000000">+503 2200-0000</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SECCIÓN: pie de página -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__word" aria-hidden="true">Arce</p>
+      <div class="site-footer__cols">
+        <p>Consultorio dental familiar<br>Colonia San Benito, San Salvador</p>
+        <ul class="social">
+          <li><a href="#" aria-label="Instagram del Consultorio Arce"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a href="#" aria-label="Facebook del Consultorio Arce"><svg class="i" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        </ul>
+        <p class="site-footer__legal">© <span id="year">2026</span> Arce Consultorio Dental · Datos de ejemplo · <a href="#top">Volver arriba</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SECCIÓN: botón flotante de WhatsApp -->
+  <a class="wa-float" href="https://wa.me/503XXXXXXXX?text=Hola%20Dra.%20Arce%2C%20quisiera%20agendar%20una%20cita.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F" target="_blank" rel="noopener" aria-label="Escribir al Consultorio Arce por WhatsApp">
+    <svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
